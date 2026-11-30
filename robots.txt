@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://romchek11q11-del.github.io/pihva/sitemap.xml
